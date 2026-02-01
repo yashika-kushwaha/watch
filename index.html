@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoElite | Luxury Smart Watches</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <!-- Logo -->
+            <a href="#" class="logo">Chrono<span>Elite</span></a>
+
+            <!-- Desktop Menu -->
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#" class="nav-link">Watches</a></li>
+                <li><a href="#" class="nav-link">Collection</a></li>
+                <li><a href="#" class="nav-link">Features</a></li>
+                <li><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- Right Side Icons -->
+            <div class="nav-icons">
+                <a href="#" class="icon-link"><i class="fas fa-search"></i></a>
+                <a href="#" class="icon-link"><i class="far fa-heart"></i></a>
+                <a href="#" class="icon-link cart-icon"><i class="fas fa-shopping-bag"></i><span
+                        class="cart-count">2</span></a>
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-nav">
+                <li><a href="#" class="mobile-link active">Home</a></li>
+                <li><a href="#" class="mobile-link">Watches</a></li>
+                <li><a href="#" class="mobile-link">Collection</a></li>
+                <li><a href="#" class="mobile-link">Features</a></li>
+                <li><a href="#" class="mobile-link">Contact</a></li>
+            </ul>
+            <div class="mobile-icons">
+                <a href="#"><i class="fas fa-search"></i> Search</a>
+                <a href="#"><i class="far fa-heart"></i> Wishlist</a>
+                <a href="#"><i class="fas fa-shopping-bag"></i> Cart (2)</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <!-- Left Content -->
+            <div class="hero-content">
+                <h6 class="hero-subtitle">Modern Time, Smart Life</h6>
+                <h1 class="hero-title">Luxury Smart <span>Watch</span></h1>
+
+                <!-- Live Clock Display -->
+                <div class="clock-container">
+                    <div class="clock-display">
+                        <span id="hours">00</span>
+                        <span class="colon">:</span>
+                        <span id="minutes">00</span>
+                        <span class="colon">:</span>
+                        <span id="seconds">00</span>
+                    </div>
+                    <p class="clock-label">Live Time Display</p>
+                </div>
+
+                <p class="hero-description">
+                    Experience the pinnacle of horological innovation with ChronoElite. Our watches combine timeless
+                    craftsmanship with cutting-edge technology, offering unparalleled precision and style for the modern
+                    connoisseur.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#" class="btn btn-primary">
+                        <span>Buy Now</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#" class="btn btn-outline">
+                        <span>Explore More</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <!-- Stats -->
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>24+</h3>
+                        <p>Premium Models</p>
+                    </div>
+                    <div class="stat">
+                        <h3>48H</h3>
+                        <p>Battery Life</p>
+                    </div>
+                    <div class="stat">
+                        <h3>5.0</h3>
+                        <p>Water Resistant</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Content - Watch Animation -->
+            <div class="hero-watch">
+                <!-- Animated Background Elements -->
+                <div class="floating-elements">
+                    <div class="circle circle-1"></div>
+                    <div class="circle circle-2"></div>
+                    <div class="circle circle-3"></div>
+                </div>
+
+                <!-- Glowing Rings -->
+                <div class="ring ring-1"></div>
+                <div class="ring ring-2"></div>
+
+                <!-- Watch Image -->
+                <div class="watch-container">
+                    <img src="image/main.png" alt="ChronoElite Luxury Smart Watch" class="watch-img">
+                </div>
+
+                <!-- Floating Elements -->
+                <div class="floating-dots">
+                    <div class="dot dot-1"></div>
+                    <div class="dot dot-2"></div>
+                    <div class="dot dot-3"></div>
+                    <div class="dot dot-4"></div>
+                </div>
+
+                <!-- Feature Tags -->
+                <div class="feature-tag tag-1">
+                    <i class="fas fa-bolt"></i>
+                    <span>Fast Charging</span>
+                </div>
+                <div class="feature-tag tag-2">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Health Monitor</span>
+                </div>
+                <div class="feature-tag tag-3">
+                    <i class="fas fa-water"></i>
+                    <span>Waterproof</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </section>
+
+
+
+
+    <!-- ======================== -->
+    <!-- FEATURED WATCHES SECTION -->
+    <!-- ======================== -->
+    <section class="featured-watches section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h6 class="section-subtitle">Premium Selection</h6>
+                <h2 class="section-title">Featured <span>Watches</span></h2>
+                <p class="section-description">Discover our curated collection of luxury timepieces, each crafted with
+                    precision and elegance.</p>
+            </div>
+
+            <div class="watches-grid">
+                <!-- Watch Card 1 -->
+                <div class="watch-card">
+                    <div class="watch-img-container">
+                        <img src="image/t1.png" alt="ChronoElite Pro" class="watch-img">
+                        <div class="watch-overlay">
+                            <a href="#" class="watch-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3 class="watch-name">ChronoElite Pro</h3>
+                        <p class="watch-features">AMOLED Display • Heart Rate Monitor • 7-Day Battery</p>
+                        <div class="watch-price">
+                            <span class="price">$1,299</span>
+                            <span class="tag">Best Seller</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch Card 2 -->
+                <div class="watch-card">
+                    <div class="watch-img-container">
+                        <img src="image/t2.png" alt="Heritage Classic" class="watch-img">
+                        <div class="watch-overlay">
+                            <a href="#" class="watch-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3 class="watch-name">Heritage Classic</h3>
+                        <p class="watch-features">Sapphire Glass • GPS Tracking • Luxury Leather Strap</p>
+                        <div class="watch-price">
+                            <span class="price">$999</span>
+                            <span class="tag tag-new">New Arrival</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch Card 3 -->
+                <div class="watch-card">
+                    <div class="watch-img-container">
+                        <img src="image/t3.png" alt="Ultra Sport" class="watch-img">
+                        <div class="watch-overlay">
+                            <a href="#" class="watch-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3 class="watch-name">Ultra Sport</h3>
+                        <p class="watch-features">Titanium Body • Swim Tracking • Always-On Display</p>
+                        <div class="watch-price">
+                            <span class="price">$1,499</span>
+                            <span class="tag tag-featured">Featured</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Watch Card 4 -->
+                <div class="watch-card">
+                    <div class="watch-img-container">
+                        <img src="image/t4.png" alt="Luna Edition" class="watch-img">
+                        <div class="watch-overlay">
+                            <a href="#" class="watch-btn">View Details <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="watch-info">
+                        <h3 class="watch-name">Luna Edition</h3>
+                        <p class="watch-features">Rose Gold Finish • Sleep Tracking • Wireless Charging</p>
+                        <div class="watch-price">
+                            <span class="price">$1,199</span>
+                            <span class="tag">Limited</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- WHY CHOOSE US SECTION -->
+    <!-- ======================== -->
+    <section class="why-choose section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h6 class="section-subtitle">Excellence in Every Detail</h6>
+                <h2 class="section-title">Why Choose <span>ChronoElite</span></h2>
+            </div>
+
+            <div class="choose-container">
+                <!-- Left Content -->
+                <div class="choose-content">
+                    <h3 class="choose-title">Crafting Timeless Excellence Since 2015</h3>
+                    <p class="choose-description">
+                        At ChronoElite, we blend traditional watchmaking craftsmanship with cutting-edge technology.
+                        Each timepiece undergoes 200+ quality checks and is assembled by master watchmakers with decades
+                        of experience.
+                    </p>
+                    <p class="choose-description">
+                        Our commitment to innovation has earned us 12 international design awards and the trust of over
+                        50,000 customers worldwide.
+                    </p>
+
+                    <div class="stats-row">
+                        <div class="stat-item">
+                            <h4>12+</h4>
+                            <p>Design Awards</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>50K+</h4>
+                            <p>Happy Customers</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>5-Year</h4>
+                            <p>Warranty</p>
+                        </div>
+                    </div>
+
+                    <a href="#" class="btn btn-primary">
+                        <span>Learn More About Us</span>
+                        <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <!-- Right Content - Feature Cards -->
+                <div class="feature-cards">
+                    <!-- Feature Card 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-gem"></i>
+                        </div>
+                        <h4 class="feature-title">Premium Materials</h4>
+                        <p class="feature-text">Crafted with sapphire crystal, titanium, and ceramic for lasting
+                            durability.</p>
+                        <div class="floating-dot"></div>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-microchip"></i>
+                        </div>
+                        <h4 class="feature-title">Smart Technology</h4>
+                        <p class="feature-text">Advanced sensors and AI-powered health monitoring for modern living.</p>
+                        <div class="floating-dot"></div>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h4 class="feature-title">Water Resistant</h4>
+                        <p class="feature-text">Up to 50 meters water resistance for swimming and water sports.</p>
+                        <div class="floating-dot"></div>
+                    </div>
+
+                    <!-- Feature Card 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-battery-full"></i>
+                        </div>
+                        <h4 class="feature-title">Long Battery Life</h4>
+                        <p class="feature-text">Up to 7 days of battery life with normal use, fast charging supported.
+                        </p>
+                        <div class="floating-dot"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- WATCH COLLECTION SLIDER -->
+    <!-- ======================== -->
+    <section class="collection-slider section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h6 class="section-subtitle">Curated Collections</h6>
+                <h2 class="section-title">Explore Our <span>Collections</span></h2>
+                <p class="section-description">Discover timepieces for every occasion and style preference.</p>
+            </div>
+        </div>
+
+        <div class="slider-container">
+            <div class="slider-wrapper">
+                <!-- Collection Slide 1 -->
+                <div class="collection-slide active">
+                    <div class="slide-content">
+                        <h3 class="collection-name">Professional Series</h3>
+                        <p class="collection-desc">For the ambitious and driven, with advanced business features.</p>
+                        <a href="#" class="collection-btn">View Collection</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="image/s1.jpg" alt="Professional Series">
+                    </div>
+                </div>
+
+                <!-- Collection Slide 2 -->
+                <div class="collection-slide">
+                    <div class="slide-content">
+                        <h3 class="collection-name">Sport Edition</h3>
+                        <p class="collection-desc">Engineered for performance with durable materials and tracking.</p>
+                        <a href="#" class="collection-btn">View Collection</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="image/s2.jpg" alt="Sport Edition">
+                    </div>
+                </div>
+
+                <!-- Collection Slide 3 -->
+                <div class="collection-slide">
+                    <div class="slide-content">
+                        <h3 class="collection-name">Heritage Classic</h3>
+                        <p class="collection-desc">Timeless designs with modern technology, for traditionalists.</p>
+                        <a href="#" class="collection-btn">View Collection</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="image/s3.jpg" alt="Heritage Classic">
+                    </div>
+                </div>
+
+                <!-- Collection Slide 4 -->
+                <div class="collection-slide">
+                    <div class="slide-content">
+                        <h3 class="collection-name">Luna Women's</h3>
+                        <p class="collection-desc">Elegant designs with feminine touches and wellness tracking.</p>
+                        <a href="#" class="collection-btn">View Collection</a>
+                    </div>
+                    <div class="slide-image">
+                        <img src="image/s4.jpg" alt="Luna Women's">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Navigation -->
+            <button class="slider-nav prev-slide">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="slider-nav next-slide">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+            </div>
+        </div>
+
+        <div class="gradient-overlay"></div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- TECH SPECS SECTION -->
+    <!-- ======================== -->
+    <section class="tech-specs section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h6 class="section-subtitle">Advanced Engineering</h6>
+                <h2 class="section-title">Technical <span>Specifications</span></h2>
+                <p class="section-description">Precision engineering meets innovative technology in every ChronoElite
+                    timepiece.</p>
+            </div>
+
+            <div class="specs-container">
+                <!-- Left Column -->
+                <div class="specs-column">
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <h4 class="spec-title">Display</h4>
+                        </div>
+                        <p class="spec-desc">1.78" AMOLED Retina Display</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 95%">
+                                <span class="progress-value">95% sRGB Coverage</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-microchip"></i>
+                            </div>
+                            <h4 class="spec-title">Processor</h4>
+                        </div>
+                        <p class="spec-desc">Dual-Core 2.0 GHz Custom Chip</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 90%">
+                                <span class="progress-value">40% Faster Performance</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <h4 class="spec-title">Sensors</h4>
+                        </div>
+                        <p class="spec-desc">Heart Rate, Blood Oxygen, ECG, Sleep Tracking</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 85%">
+                                <span class="progress-value">12 Health Sensors</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column -->
+                <div class="specs-column">
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-battery-full"></i>
+                            </div>
+                            <h4 class="spec-title">Battery</h4>
+                        </div>
+                        <p class="spec-desc">480 mAh Lithium Polymer</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 88%">
+                                <span class="progress-value">7-Day Battery Life</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-wifi"></i>
+                            </div>
+                            <h4 class="spec-title">Connectivity</h4>
+                        </div>
+                        <p class="spec-desc">Bluetooth 5.2, Wi-Fi, NFC, GPS</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 92%">
+                                <span class="progress-value">Ultra-Fast Connectivity</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="spec-item">
+                        <div class="spec-header">
+                            <div class="spec-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4 class="spec-title">Durability</h4>
+                        </div>
+                        <p class="spec-desc">Sapphire Crystal, Titanium Body, 50M Water Resistant</p>
+                        <div class="spec-progress">
+                            <div class="progress-bar" style="width: 98%">
+                                <span class="progress-value">Military Grade Protection</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="specs-footer">
+                <p class="specs-note">All specifications are based on ChronoElite Pro model. Actual specifications may
+                    vary by model.</p>
+                <a href="#" class="btn btn-outline">
+                    <span>Download Full Tech Specs</span>
+                    <i class="fas fa-download"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- TESTIMONIALS SECTION -->
+    <!-- ======================== -->
+    <section class="testimonials section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h6 class="section-subtitle">Customer Stories</h6>
+                <h2 class="section-title">What Our <span>Clients Say</span></h2>
+                <p class="section-description">Join thousands of satisfied customers who have chosen ChronoElite for
+                    their luxury smartwatch needs.</p>
+            </div>
+
+            <div class="testimonials-slider">
+                <!-- Testimonial Card 1 -->
+                <div class="testimonial-card active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The ChronoElite Pro exceeded my expectations. The craftsmanship is exceptional, and the
+                            smart features are seamlessly integrated. It's more than a watch; it's a statement piece."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="image/32.jpg" alt="Michael Chen" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Michael Chen</h4>
+                                <p class="author-role">Tech Entrepreneur</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "As a professional athlete, I need a watch that can keep up with my training. The
+                            ChronoElite Sport Edition delivers with precise tracking and durable construction."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="image/33.jpg" alt="Sarah Johnson" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">Sarah Johnson</h4>
+                                <p class="author-role">Professional Swimmer</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial Card 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The battery life is incredible! I only need to charge it once a week, and the fast charging
+                            means I'm never without it for long. The design is both classic and modern."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="image/34.jpg" alt="David Rodriguez" class="author-img">
+                            <div class="author-info">
+                                <h4 class="author-name">David Rodriguez</h4>
+                                <p class="author-role">Business Executive</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimonial Navigation Dots -->
+            <div class="testimonial-dots">
+                <span class="testimonial-dot active" data-testimonial="0"></span>
+                <span class="testimonial-dot" data-testimonial="1"></span>
+                <span class="testimonial-dot" data-testimonial="2"></span>
+            </div>
+        </div>
+
+        <!-- Background Blur Circles -->
+        <div class="testimonial-bg">
+            <div class="bg-circle"></div>
+            <div class="bg-circle"></div>
+            <div class="bg-circle"></div>
+        </div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- CTA SECTION -->
+    <!-- ======================== -->
+    <section class="cta-section section-padding">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Time Meets <span>Perfection</span></h2>
+                <p class="cta-description">
+                    Join the elite community of watch enthusiasts who have chosen ChronoElite.
+                    Experience the perfect fusion of traditional craftsmanship and modern technology.
+                </p>
+                <a href="#" class="btn btn-primary btn-glow">
+                    <span>Shop Now</span>
+                    <i class="fas fa-shopping-bag"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Glow Effects -->
+        <div class="cta-glow glow-1"></div>
+        <div class="cta-glow glow-2"></div>
+        <div class="cta-glow glow-3"></div>
+    </section>
+
+    <!-- ======================== -->
+    <!-- FOOTER SECTION -->
+    <!-- ======================== -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Main Footer Content -->
+            <div class="footer-main">
+                <!-- Column 1: Brand Info -->
+                <div class="footer-col">
+                    <a href="#" class="footer-logo">Chrono<span>Elite</span></a>
+                    <p class="footer-description">
+                        Crafting timeless luxury smartwatches that blend traditional craftsmanship with cutting-edge
+                        technology since 2015.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Home</a></li>
+                        <li><a href="#" class="footer-link">Watches</a></li>
+                        <li><a href="#" class="footer-link">Collection</a></li>
+                        <li><a href="#" class="footer-link">Features</a></li>
+                        <li><a href="#" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Support -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">FAQ</a></li>
+                        <li><a href="#" class="footer-link">Shipping Policy</a></li>
+                        <li><a href="#" class="footer-link">Returns & Exchanges</a></li>
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter -->
+                <div class="footer-col">
+                    <h4 class="footer-title">Stay Updated</h4>
+                    <p class="footer-newsletter-text">
+                        Subscribe to our newsletter for exclusive offers, new releases, and watchmaking insights.
+                    </p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email address" class="newsletter-input">
+                        <button type="submit" class="newsletter-btn">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                    <p class="footer-note">We respect your privacy. Unsubscribe at any time.</p>
+                </div>
+            </div>
+
+            <!-- Footer Divider -->
+            <div class="footer-divider">
+                <div class="divider-line"></div>
+            </div>
+
+            <!-- Footer Bottom -->
+            <div class="footer-bottom">
+                <div class="copyright">
+                    <p>&copy; <span id="currentYear"></span> ChronoElite. All rights reserved.</p>
+                </div>
+                <div class="footer-payments">
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fab fa-cc-amex" title="American Express"></i>
+                    <i class="fab fa-cc-paypal" title="PayPal"></i>
+                    <i class="fab fa-cc-apple-pay" title="Apple Pay"></i>
+                </div>
+            </div>
+        </div>
+
+        <!-- Back to Top Button -->
+        <a href="#" class="back-to-top">
+            <i class="fas fa-chevron-up"></i>
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
